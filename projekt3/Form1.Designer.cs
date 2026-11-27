@@ -34,10 +34,11 @@
             // 
             // btn
             // 
-            this.btn.Location = new System.Drawing.Point(565, 305);
+            this.btn.Location = new System.Drawing.Point(71, 224);
             this.btn.Name = "btn";
             this.btn.Size = new System.Drawing.Size(147, 48);
             this.btn.TabIndex = 0;
+            this.btn.Text = "Dodaj";
             this.btn.UseVisualStyleBackColor = true;
             this.btn.Click += new System.EventHandler(this.button1_Click);
             // 
@@ -58,7 +59,6 @@
             this.Controls.Add(this.textBox1);
             this.Controls.Add(this.btn);
             this.Name = "Form1";
-            this.Text = "Form1";
             this.ResumeLayout(false);
             this.PerformLayout();
 

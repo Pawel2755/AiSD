@@ -8,15 +8,15 @@ namespace projekt3
 {
     internal class Drzewo
     {
-       public Wezel korzen;
+        public Wezel korzen;
         public int liczbaElementow;
         public void Dodaj(int a)
         {
             this.DodajBTS(new Wezel(a));
-        } 
-        public  void DodajBTS(Wezel nowyWezel)
+        }
+        public void DodajBTS(Wezel nowyWezel)
         {
-           if (korzen == null)
+            if (korzen == null)
             {
                 korzen = nowyWezel;
                 liczbaElementow++;
@@ -39,7 +39,7 @@ namespace projekt3
                 }
                 else
                 {
-                    if(obecny.prawa == null)
+                    if (obecny.prawa == null)
                     {
                         obecny.prawa = nowyWezel;
                         liczbaElementow++;

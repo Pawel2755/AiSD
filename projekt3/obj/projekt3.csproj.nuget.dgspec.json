@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\184984\\projekt3\\projekt3.csproj": {}
+    "D:\\184923\\projekt3\\projekt3.csproj": {}
   },
   "projects": {
-    "D:\\184984\\projekt3\\projekt3.csproj": {
+    "D:\\184923\\projekt3\\projekt3.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\184984\\projekt3\\projekt3.csproj",
+        "projectUniqueName": "D:\\184923\\projekt3\\projekt3.csproj",
         "projectName": "projekt3",
-        "projectPath": "D:\\184984\\projekt3\\projekt3.csproj",
+        "projectPath": "D:\\184923\\projekt3\\projekt3.csproj",
         "packagesPath": "C:\\Users\\local\\.nuget\\packages\\",
-        "outputPath": "D:\\184984\\projekt3\\obj\\",
+        "outputPath": "D:\\184923\\projekt3\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\local\\AppData\\Roaming\\NuGet\\NuGet.Config",

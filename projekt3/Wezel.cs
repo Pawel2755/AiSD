@@ -20,7 +20,7 @@ namespace projekt3
         }
         public override string ToString()
         {
-            return base.ToString();
+            return Wartosc.ToString();
         }
 
 
