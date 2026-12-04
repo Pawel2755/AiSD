@@ -1,0 +1,17 @@
+D:\184984\listy\bin\Debug\net6.0-windows\listy.exe
+D:\184984\listy\bin\Debug\net6.0-windows\listy.deps.json
+D:\184984\listy\bin\Debug\net6.0-windows\listy.runtimeconfig.json
+D:\184984\listy\bin\Debug\net6.0-windows\listy.dll
+D:\184984\listy\bin\Debug\net6.0-windows\listy.pdb
+D:\184984\listy\obj\Debug\net6.0-windows\listy.csproj.AssemblyReference.cache
+D:\184984\listy\obj\Debug\net6.0-windows\listy.Form1.resources
+D:\184984\listy\obj\Debug\net6.0-windows\listy.csproj.GenerateResource.cache
+D:\184984\listy\obj\Debug\net6.0-windows\listy.GeneratedMSBuildEditorConfig.editorconfig
+D:\184984\listy\obj\Debug\net6.0-windows\listy.AssemblyInfoInputs.cache
+D:\184984\listy\obj\Debug\net6.0-windows\listy.AssemblyInfo.cs
+D:\184984\listy\obj\Debug\net6.0-windows\listy.csproj.CoreCompileInputs.cache
+D:\184984\listy\obj\Debug\net6.0-windows\listy.dll
+D:\184984\listy\obj\Debug\net6.0-windows\refint\listy.dll
+D:\184984\listy\obj\Debug\net6.0-windows\listy.pdb
+D:\184984\listy\obj\Debug\net6.0-windows\listy.genruntimeconfig.cache
+D:\184984\listy\obj\Debug\net6.0-windows\ref\listy.dll
